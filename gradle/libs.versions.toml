@@ -9,7 +9,7 @@ flyway = "12.4.0"
 micrometer-prometheus = "1.16.5"
 springdoc = "3.0.3"
 logstash-logback = "9.0"
-mockk = "1.14.9"
+mockk = "1.14.11"
 kotest = "6.1.11"
 wiremock = "3.9.2"
 
